@@ -1,5 +1,4 @@
-# List All Spark Configuration Variables
-
+> ### List All Spark Configuration Variables
 
 
 import org.apache.spark.{SparkConf, SparkContext}
@@ -18,4 +17,4 @@ object SparkConfTest {
       println(sparkconf)
     }
   }
-}
+ }
