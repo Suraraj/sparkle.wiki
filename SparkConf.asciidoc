@@ -14,8 +14,8 @@ object SparkConfTest {
   def main(args: Array[String]): Unit = {
     var allSparkConfs = sparkContext.getConf
 
-    for (str <- allSparkConfs.getAll) {
-      println(str)
+    for (sparkconf<- allSparkConfs.getAll) {
+      println(sparkconf)
     }
   }
 }
