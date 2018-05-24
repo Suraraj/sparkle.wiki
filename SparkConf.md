@@ -2,6 +2,7 @@
 
 import org.apache.spark.{SparkConf, SparkContext}
 
+
 object SparkConfTest {
   var sparkConf = new SparkConf()
     .setMaster("local")
